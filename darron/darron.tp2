@@ -38,12 +38,13 @@ ALWAYS
 	 *    Convert strings to UTF-8 for BGEE/BG2EE                                                    *
 	 *    No exception, everything needs to be converted                                             *
 	 * --------------------------------------------------------------------------------------------- */
-	ACTION_DEFINE_ARRAY cr_reload BEGIN setup items END
+	ACTION_DEFINE_ARRAY cr_reload BEGIN  items END
 	// any tra files used in LANGUAGE need to be reloaded after UTF-8 conversion
-	ACTION_DEFINE_ARRAY cr_noconvert BEGIN install END
+	ACTION_DEFINE_ARRAY cr_noconvert BEGIN setup END
 	LAF HANDLE_CHARSETS
 		INT_VAR
 			infer_charsets = 1
+			from_utf8 = 1
 		STR_VAR
 			tra_path = EVAL ~%MOD_FOLDER%/lang~
 			noconvert_array = cr_noconvert
@@ -86,7 +87,7 @@ LANGUAGE ~Russian~
 
 LANGUAGE ~Simplified Chinese~
          ~schinese~
-         ~darron/lang/schinese/install.tra~
+         ~darron/lang/schinese/setup.tra~
          ~darron/lang/schinese/items.tra~
 
 /* ======================= *

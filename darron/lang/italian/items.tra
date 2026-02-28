@@ -12,14 +12,14 @@
 
 /* DEPRECATED as of v2.0.0
 @101  = ~Anello~
-@103  = ~Un anello Ë una piccola fascia di metallo prezioso utilizzata come gioiello. Alcuni anelli rari sono stati incantati e hanno acquisito poteri magici. Questi anelli sono molto ricercati, soprattutto dagli avventurieri.~*/
-@102  = ~Anello della Resistenza all'Elettricit‡~
-@104  = ~Le origini di questo anello sono sconosciute. Forse fu creato da un mago che cercÚ di viaggiare nel piano elementale dell'Aria.
+@103  = ~Un anello √® una piccola fascia di metallo prezioso utilizzata come gioiello. Alcuni anelli rari sono stati incantati e hanno acquisito poteri magici. Questi anelli sono molto ricercati, soprattutto dagli avventurieri.~*/
+@102  = ~Anello della Resistenza all'Elettricit√†~
+@104  = ~Le origini di questo anello sono sconosciute. Forse fu creato da un mago che cerc√≤ di viaggiare nel piano elementale dell'Aria.
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
-- Resistenza all'Elettricit‡: +40%
+Abilit√† durante l'uso:
+- Resistenza all'Elettricit√†: +40%
 
 Peso: 0
 
@@ -27,11 +27,11 @@ Non utilizzabile da:
  Ammazzastregoni~
 
 @105  = ~Anello dello scassinare facile~
-@106  = ~Questo anello fu creato dal capo di una gilda di ladri i cui membri erano molto maldestri. Grazie ai magici poteri di questo anello qualsiasi serratura sar‡ pi˘ facile da aprire.
+@106  = ~Questo anello fu creato dal capo di una gilda di ladri i cui membri erano molto maldestri. Grazie ai magici poteri di questo anello qualsiasi serratura sar√† pi√π facile da aprire.
 
 STATISTICHE:
 
-Abilit‡ attivabili:
+Abilit√† attivabili:
 - Scassinare serrature tre volte al giorno.
 
 Peso: 0
@@ -41,7 +41,7 @@ Non utilizzabile da:
 
 /* DEPRECATED as of v2.0.0
 @107  = ~Corazza di cuoio~
-@109  = ~La Corazza di cuoio, contrariamente a quanto si crede, non utilizza cuoio morbido e flessibile come quello per gli stivali dei ranger o gli abiti dei druidi, perchÈ quel tipo di cuoio non offre protezione migliore dei semplici abiti.
+@109  = ~La Corazza di cuoio, contrariamente a quanto si crede, non utilizza cuoio morbido e flessibile come quello per gli stivali dei ranger o gli abiti dei druidi, perch√© quel tipo di cuoio non offre protezione migliore dei semplici abiti.
 
 STATISTICHE:
 
@@ -50,7 +50,7 @@ Peso: 15
 Non utilizzabile da:
  Mago~*/
 @108  = ~Armatura di Aurumvorax +2~
-@110  = ~Si crede che questa armatura dalla tonalit‡ dorata sia stata fatta con la pelle di un feroce Aurumvorax, una bestia vorace con sei gambe che si ciba non solo di carne ma anche di metalli preziosi come l'oro. L'alimentazione della creatura d‡ alla sua pelle un aspetto raffinato e con incredibili qualit‡ protettive, qualit‡ che gli consentono anche la resistenza a certe armi.
+@110  = ~Si crede che questa armatura dalla tonalit√† dorata sia stata fatta con la pelle di un feroce Aurumvorax, una bestia vorace con sei gambe che si ciba non solo di carne ma anche di metalli preziosi come l'oro. L'alimentazione della creatura d√† alla sua pelle un aspetto raffinato e con incredibili qualit√† protettive, qualit√† che gli consentono anche la resistenza a certe armi.
 
 STATISTICHE:
 
@@ -67,11 +67,11 @@ Non utilizzabile da:
  Kensai~
 
 @111  = ~Armatura del Maestro dei Ladri~
-@112  = ~Le origini di questa armatura si perdono nella notte dei tempi. Per anni i capi delle pi˘ importanti gilde di ladri hanno combattuto per accaparrarsi questa armatura poichÈ si dice che chi la possieder‡ diventer‡ il miglior ladro di tutti i tempi e si potr‡ fregiare del titolo di Maestro dei Ladri.
+@112  = ~Le origini di questa armatura si perdono nella notte dei tempi. Per anni i capi delle pi√π importanti gilde di ladri hanno combattuto per accaparrarsi questa armatura poich√© si dice che chi la possieder√† diventer√† il miglior ladro di tutti i tempi e si potr√† fregiare del titolo di Maestro dei Ladri.
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
+Abilit√† durante l'uso:
 - +2 di Bonus alla Destrezza
 - +75% a Nascondersi nelle ombre
 
@@ -86,13 +86,13 @@ Utilizzabile solo da:
 
 /* DEPRECATED as of v2.0.0
 @113  = ~Arco Corto~
-@115  = ~Quando furono creati i primi archi corti non avevano questo nome. Oggigiorno questo termine si riferisce a ogni arma di questo tipo che non Ë un arco lungo. Le aste degli archi corti hanno una lunghezza media di 15 centimetri. Con il trascorrere degli anni si Ë cercato di aumentare la gittata degli archi aumentandone la flessibilit‡ senza cambiare la sua lunghezza. Giungendo, in questo caso, alla creazione dell'arco lungo.
+@115  = ~Quando furono creati i primi archi corti non avevano questo nome. Oggigiorno questo termine si riferisce a ogni arma di questo tipo che non √® un arco lungo. Le aste degli archi corti hanno una lunghezza media di 15 centimetri. Con il trascorrere degli anni si √® cercato di aumentare la gittata degli archi aumentandone la flessibilit√† senza cambiare la sua lunghezza. Giungendo, in questo caso, alla creazione dell'arco lungo.
 
 STATISTICHE:
 
 Danno:
 Peso: 2
-Fattore velocit‡: 6
+Fattore velocit√†: 6
 Tipo di competenza: Arco corto
 Non utilizzabile da:
  Druido
@@ -103,11 +103,11 @@ Non utilizzabile da:
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
+Abilit√† durante l'uso:
 - Classe Armatura: +1
 
 THAC0: +2
-Fattore-velocit‡: 4
+Fattore-velocit√†: 4
 Tipo di Competenza: Arco Corto
 Tipo: a due mani
 Richiede:
@@ -125,13 +125,13 @@ Non utilizzabile da:
 
 /* DEPRECATED as of v2.0.0
 @117  = ~Bracciali~
-@119  = ~I bracciali sono spesse fasce di metallo o cuoio che vengono fissate, allacciate o legate all'avambraccio di un personaggio. Di solito la magia che viene instillata nei bracciali Ë valida solo durante un combattimento, in quanto la maggior parte dei bracciali serve a proteggere colui che li indossa dalle ferite o a migliorare le probabilit‡ di colpire un nemico. Esistono tuttavia delle eccezioni, anche se tali oggetti sono pi˘ che rari.~*/
+@119  = ~I bracciali sono spesse fasce di metallo o cuoio che vengono fissate, allacciate o legate all'avambraccio di un personaggio. Di solito la magia che viene instillata nei bracciali √® valida solo durante un combattimento, in quanto la maggior parte dei bracciali serve a proteggere colui che li indossa dalle ferite o a migliorare le probabilit√† di colpire un nemico. Esistono tuttavia delle eccezioni, anche se tali oggetti sono pi√π che rari.~*/
 @118  = ~Guanti del Borseggiatore Veterano~
-@120  = ~Questi guanti appartenevano al grande ladro Urank di Baldur's Gate. Dopo aver accumulato una grande fortuna e divenuto un mercante, giurÚ di non rubare pi˘, vendendo i suoi guanti speciali per evitare la tentazione di rubare ancora. Dopo un pÚ di tempo i suoi affari andarono male e lui andÚ in rovina.
+@120  = ~Questi guanti appartenevano al grande ladro Urank di Baldur's Gate. Dopo aver accumulato una grande fortuna e divenuto un mercante, giur√≤ di non rubare pi√π, vendendo i suoi guanti speciali per evitare la tentazione di rubare ancora. Dopo un p√≤ di tempo i suoi affari andarono male e lui and√≤ in rovina.
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
+Abilit√† durante l'uso:
 - Svuotare Tasche: +40%
 
 Peso: 2
@@ -142,13 +142,13 @@ Utilizzabile solo da:
 
 /* DEPRECATED as of v2.0.0
 @121  = ~Mantello~
-@123  = ~Il mantello puÚ avere qualsiasi forma ed essere di qualsiasi tipo di stoffa. Le forme pi˘ comuni sono un pezzo circolare di tessuto con un foro per la testa e tessuto drappeggiato attorno al collo legato da una catenella, una spilla, una cordicella o spilli.~*/
+@123  = ~Il mantello pu√≤ avere qualsiasi forma ed essere di qualsiasi tipo di stoffa. Le forme pi√π comuni sono un pezzo circolare di tessuto con un foro per la testa e tessuto drappeggiato attorno al collo legato da una catenella, una spilla, una cordicella o spilli.~*/
 @122  = ~Mantello delle Ombre~
-@124  = ~Il Mantello delle Ombre fu creato per farlo utilizzare dai Maestri dei Ladri Tenebrosi di Amn. I Maestri dei Ladri Tenebrosi sono l'ordine pi˘ alto all'interno della gerarchia dei Ladri Tenebrosi.
+@124  = ~Il Mantello delle Ombre fu creato per farlo utilizzare dai Maestri dei Ladri Tenebrosi di Amn. I Maestri dei Ladri Tenebrosi sono l'ordine pi√π alto all'interno della gerarchia dei Ladri Tenebrosi.
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
+Abilit√† durante l'uso:
 - +40% a Nascondersi nelle ombre
 
 Peso: 2
@@ -158,26 +158,26 @@ Utilizzabile solo da:
 
 /* DEPRECATED as of v2.0.0
 @125  = ~Pugnale~
-@127  = ~Il pugnale ha in genere una lama appuntita e a doppio taglio, al contrario del coltello, che ha la lama affilata solo da un lato ed Ë pi˘ corto del pugnale.
+@127  = ~Il pugnale ha in genere una lama appuntita e a doppio taglio, al contrario del coltello, che ha la lama affilata solo da un lato ed √® pi√π corto del pugnale.
 
 STATISTICHE:
 
 Danno: 1D4
 Tipo di danno: Perforante
 Peso: 1
-Fattore velocit‡: 2
+Fattore velocit√†: 2
 Tipo di competenza: Pugnale
 Non utilizzabile da:
  Chierico~*/
 @126  = ~Pugnale +1: l'Aculeo dello Scorpione~
-@128  = ~Questo pugnale È stato creato con l'aculeo di un piccolo scorpione, poichÈ gli scorpioni piccoli hanno il veleno molto pi˘ letale degli scorpioni adulti. Il veleno nella lama si espande rapidamente nel corpo della vittima appena dopo il primo colpo andato a buon fine.
+@128  = ~Questo pugnale √© stato creato con l'aculeo di un piccolo scorpione, poich√© gli scorpioni piccoli hanno il veleno molto pi√π letale degli scorpioni adulti. Il veleno nella lama si espande rapidamente nel corpo della vittima appena dopo il primo colpo andato a buon fine.
 
 STATISTICHE:
 
 Danno: 1D4+1, +2 di Danni da Veleno al secondo (per 10 secondi)
 THAC0: +1
 Tipo di danno: Perforante
-Fattore velocit‡: 1
+Fattore velocit√†: 1
 Tipo di competenza: Pugnale
 Tipo: A una mano
 Richiede:
@@ -190,17 +190,17 @@ Non utilizzabile da:
  Addestratore di Animali~
 
 @129  = ~Pugnale +2: il Pugnale della Morte~
-@130  = ~Questo pugnale fu creato da un mago malvagio, che lo incantÚ con terribili incantesimi di morte per utilizzarlo come arma personale. Purtroppo trovÚ lui stesso la morte per mano del pugnale, pungendosi accidentalmente il dito mentre stava utilizzando il pugnale per aprire una lettera.
+@130  = ~Questo pugnale fu creato da un mago malvagio, che lo incant√≤ con terribili incantesimi di morte per utilizzarlo come arma personale. Purtroppo trov√≤ lui stesso la morte per mano del pugnale, pungendosi accidentalmente il dito mentre stava utilizzando il pugnale per aprire una lettera.
 
 STATISTICHE:
 
-Capacit‡ di combattimento:
-- 20% ad ogni colpo la vittima deve fare un tiro salvezza contro morte magica (con una penalit‡ di -3) o morire all'istante.
+Capacit√† di combattimento:
+- 20% ad ogni colpo la vittima deve fare un tiro salvezza contro morte magica (con una penalit√† di -3) o morire all'istante.
 
 THAC0: +2
 Danno: 1D4+2
 Tipo di danno: Perforante
-Fattore velocit‡: 0
+Fattore velocit√†: 0
 Tipo di competenza: Pugnale
 Tipo: ad una mano
 Richiede:
@@ -219,8 +219,8 @@ Non utilizzabile da:
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
-- Colui che lo indossa Ë immune al colpo alle spalle.
+Abilit√† durante l'uso:
+- Colui che lo indossa √® immune al colpo alle spalle.
 
 Peso: 1
 
@@ -229,17 +229,17 @@ Utilizzabile solo da:
 
 /* DEPRECATED as of v2.0.0
 @135  = ~Stivali~
-@137  = ~Gli stivali vengono di solito fatti a mano dai ciabattini. Gli stivali comuni sono fatti utilizzando un'unica forma, ma quelli di buona qualit‡ sono fatti su misura per il piede di chi li indosser‡.
+@137  = ~Gli stivali vengono di solito fatti a mano dai ciabattini. Gli stivali comuni sono fatti utilizzando un'unica forma, ma quelli di buona qualit√† sono fatti su misura per il piede di chi li indosser√†.
 
 STATISTICHE:
 
 Peso: 4~*/
 @136  = ~Stivali Silenziosi del Veterano~
-@138  = ~La furtivit‡ È la migliore arma per la maggior parte dei ladri. Per questo motivo i ladri hanno creato molti oggetti magici per migliorare questo aspetto. Questi stivali, perÚ, non furono originariamente creati per un ladro, ma per un nobile che voleva spiare la moglie infedele. Fu assassinato dall'amante di sua moglie e da allora di questi stivali si persero le tracce. Alcuni sostengono che quell'amante era proprio Darron e che gli stivali li prese lui.
+@138  = ~La furtivit√† √© la migliore arma per la maggior parte dei ladri. Per questo motivo i ladri hanno creato molti oggetti magici per migliorare questo aspetto. Questi stivali, per√≤, non furono originariamente creati per un ladro, ma per un nobile che voleva spiare la moglie infedele. Fu assassinato dall'amante di sua moglie e da allora di questi stivali si persero le tracce. Alcuni sostengono che quell'amante era proprio Darron e che gli stivali li prese lui.
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
+Abilit√† durante l'uso:
 - Muoversi silenziosamente: +30%
 - Nascondersi nelle ombre: +20%
 
@@ -255,22 +255,22 @@ Utilizzabile da:
 
 STATISTICHE:
 
-Abilit‡ durante l'uso:
-- Immunit‡ al veleno
+Abilit√† durante l'uso:
+- Immunit√† al veleno
 - Bonus alla Classe Armatura: +1 contro le armi perforanti
 
 Peso: 4~
 
 /* DEPRECATED as of v2.0.0
 @141  = ~Katana~
-@143  = ~La katana Ë una spada leggermente curva, ad un filo, che termina con una parte appuntita. La katana Ë forse una delle migliore spade mai fatte, le tappe per la sua creazione sono un lungo e segreto processo, pi˘ una forma di arte che altro. Questa spada Ë un'importante sfaccettatura della cultura Kara-Tur. Toccare o maneggiare la katana di un samurai vuol dire insultarlo o stimolare la sua collera. Per un gaijin, o straniero, avere questa spada Ë un raro evento. Il gaijin puÚ essere un grande ed onorato amico di un importante ministro oppure ha ucciso un samurai.
+@143  = ~La katana √® una spada leggermente curva, ad un filo, che termina con una parte appuntita. La katana √® forse una delle migliore spade mai fatte, le tappe per la sua creazione sono un lungo e segreto processo, pi√π una forma di arte che altro. Questa spada √® un'importante sfaccettatura della cultura Kara-Tur. Toccare o maneggiare la katana di un samurai vuol dire insultarlo o stimolare la sua collera. Per un gaijin, o straniero, avere questa spada √® un raro evento. Il gaijin pu√≤ essere un grande ed onorato amico di un importante ministro oppure ha ucciso un samurai.
 
 STATISTICHE:
 
 Danno: 1D10
 Tipo di danno: tagliente
 Peso: 6
-Fattore velocit‡: 4
+Fattore velocit√†: 4
 Tipo di competenza: Katana
 Tipo: ad una mano
 Non utilizzabile da:
@@ -278,14 +278,14 @@ Non utilizzabile da:
  Mago
  Chierico~*/
 @142  = ~La Via del Maestro Li~
-@144  = ~Un tempo si credeva che esisteva solo un esemplare che provasse la maestria di questo maestro artigiano, ma ora si sa che diverse di queste katane furono imbarcate su una nave che si incagliÚ lungo la Costa della Spada alcuni anni fa. Tutte le katane portavano il sigillo del Maestro Hu Li, il grande artigiano dell'Est, ma poco altro si conosce di lui.
+@144  = ~Un tempo si credeva che esisteva solo un esemplare che provasse la maestria di questo maestro artigiano, ma ora si sa che diverse di queste katane furono imbarcate su una nave che si incagli√≤ lungo la Costa della Spada alcuni anni fa. Tutte le katane portavano il sigillo del Maestro Hu Li, il grande artigiano dell'Est, ma poco altro si conosce di lui.
 
 STATISTICHE:
 
 THAC0: +2
 Danno: 1d10+2 +2 punti al danno da acido.
 Tipo di danno: tagliente
-Fattore velocit‡: 1
+Fattore velocit√†: 1
 Tipo di competenza: Katana
 Tipo: ad una mano
 Richiede:
@@ -300,17 +300,17 @@ Non utilizzabile da:
  Addestratore di Animali~
 
 @145  = ~Katana +3 Furia del Drago~
-@146  = ~BenchÈ apparentemente sembri una spada normale, questa katana Ë stata in grado di uccidere un terribile drago. L'anima del drago Ë racchiusa all'interno della spada, dandogli grandi poteri per dominare il fuoco.
+@146  = ~Bench√© apparentemente sembri una spada normale, questa katana √® stata in grado di uccidere un terribile drago. L'anima del drago √® racchiusa all'interno della spada, dandogli grandi poteri per dominare il fuoco.
 
 STATISTICHE:
 
-Abilit‡ attivabili:
-- PuÚ lanciare Palla di Fuoco una volta al giorno.
+Abilit√† attivabili:
+- Pu√≤ lanciare Palla di Fuoco una volta al giorno.
 
 THAC0: +3
 Danno: 1d12+3 +6 al danno da fuoco
 Tipo di danno: tagliente
-Fattore velocit‡: 1
+Fattore velocit√†: 1
 Tipo di competenza: Katana
 Tipo: ad una mano
 Richiede:
@@ -334,24 +334,24 @@ Tempo di Lancio: 9
 Area d'effetto: Speciale
 Tiro salvezza: Speciale
 
-Questo incantesimo È una versione avanzata dell'incantesimo "Forziere Dimensionale". Fondamentalmente le funzioni dell'incantesimo sono simili ma incorpora un guardiano planare affinchÈ custodisca lo scrigno nella sua locazione tra i piani, evitando che sia saccheggiato ed esaminato dalle creature native dei vari piani.
+Questo incantesimo √© una versione avanzata dell'incantesimo "Forziere Dimensionale". Fondamentalmente le funzioni dell'incantesimo sono simili ma incorpora un guardiano planare affinch√© custodisca lo scrigno nella sua locazione tra i piani, evitando che sia saccheggiato ed esaminato dalle creature native dei vari piani.
 
-Quando l'incantesimo viene lanciato, si invocher‡ il Guardiano del Forziere, che metter‡ a disposizione il contenuto del Forziere del mago. L'interno di questo forziere È di fatto incorporeo, e quindi puÚ contenere praticamente qualsiasi oggetto si vuole.
+Quando l'incantesimo viene lanciato, si invocher√† il Guardiano del Forziere, che metter√† a disposizione il contenuto del Forziere del mago. L'interno di questo forziere √© di fatto incorporeo, e quindi pu√≤ contenere praticamente qualsiasi oggetto si vuole.
 
-Il Guardiano È legato alla volont‡ del mago, ma non combatter‡ mentre È nel Primo Piano Materiale, lotter‡ solamente contro le creature che cercheranno di aprire il forziere. Tuttavia, se Ë attaccato nel breve tempo che rimane con il mago, si difender‡ dall'attacco attaccando a sua volta e dissiper‡ qualsiasi magia. Se viene distrutto, si ricomporr‡ vicino al forziere su un altro piano, poichÈ la sua essenza Ë legata al forziere e sar‡ definitivamente distrutto solo quando il forziere sar‡ distrutto. Un'altra ragione in pi˘ che costringe il Guardiano a sorvegliare il tesoro del forziere.~
+Il Guardiano √© legato alla volont√† del mago, ma non combatter√† mentre √© nel Primo Piano Materiale, lotter√† solamente contro le creature che cercheranno di aprire il forziere. Tuttavia, se √® attaccato nel breve tempo che rimane con il mago, si difender√† dall'attacco attaccando a sua volta e dissiper√† qualsiasi magia. Se viene distrutto, si ricomporr√† vicino al forziere su un altro piano, poich√© la sua essenza √® legata al forziere e sar√† definitivamente distrutto solo quando il forziere sar√† distrutto. Un'altra ragione in pi√π che costringe il Guardiano a sorvegliare il tesoro del forziere.~
 
 @149  = ~Statua~
 @150  = ~Statua del Guardiano~
-@151  = ~Questa statua rappresenta un essere di una grandezza superiore ad un umano. Dalla sua posizione si puÚ capire che si sta facendo strada attraverso un fluido mentre sorregge qualcosa di pesante tra le sue braccia.
+@151  = ~Questa statua rappresenta un essere di una grandezza superiore ad un umano. Dalla sua posizione si pu√≤ capire che si sta facendo strada attraverso un fluido mentre sorregge qualcosa di pesante tra le sue braccia.
 
-La sua utilit‡ È sconosciuta, ma sembra avere a che fare con qualche tipo di potere magico.
+La sua utilit√† √© sconosciuta, ma sembra avere a che fare con qualche tipo di potere magico.
 
 Peso: 15~
-@152  = ~Questa statua È stata incantata con un incantesimo migliorato di Forziere Dimensionale. Durante l'uso la statua evocher‡ una creatura chiamata il Guardiano, che ha l'incarico di proteggere un forziere magico.
+@152  = ~Questa statua √© stata incantata con un incantesimo migliorato di Forziere Dimensionale. Durante l'uso la statua evocher√† una creatura chiamata il Guardiano, che ha l'incarico di proteggere un forziere magico.
 
-Questo forziere Ë fatto con materiali molto preziosi, ma il suo potere È quello di essere in grado di immagazzinare un grande numero di oggetti. Il forziere, si trova in un luogo interplanare, protetto da qualsiasi eventuale furto.
+Questo forziere √® fatto con materiali molto preziosi, ma il suo potere √© quello di essere in grado di immagazzinare un grande numero di oggetti. Il forziere, si trova in un luogo interplanare, protetto da qualsiasi eventuale furto.
 
-Il mago puÚ evocare dalla sua parte il Guardiano fino a due volte al giorno e in quel momento puÚ accedere e rimuovere gli oggetti all'interno del forziere a suo piacimento.
+Il mago pu√≤ evocare dalla sua parte il Guardiano fino a due volte al giorno e in quel momento pu√≤ accedere e rimuovere gli oggetti all'interno del forziere a suo piacimento.
 
 Peso: 15~
 @153  = ~Guardiano~

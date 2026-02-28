@@ -3,7 +3,7 @@
 /* ================= *
  *  Usability flags  *
  * ================= */
-@9001 = ~\([Ss]Ûlo[ %tab%]+\)?[Pp]ermitido[ %tab%]+[Aa][ %tab%]*:~
+@9001 = ~\([Ss]√≥lo[ %tab%]+\)?[Pp]ermitido[ %tab%]+[Aa][ %tab%]*:~
 @9002 = ~[Nn]o[ %tab%]+[Pp]ermitido[ %tab%]+[Aa][ %tab%]*:~
 
 /* ======= *
@@ -12,11 +12,11 @@
 
 /* DEPRECATED as of v2.0.0
 @101  = ~Anillo~
-@103  = ~Un anillo es una pequeÒa banda de metal precioso que se utiliza como joya. Algunos anillos poco comunes han tenido encantamientos que confieren varias propiedades m·gicas. Estos anillos son muy buscados, especialmente por aquÈllos que se dedican a las aventuras.~*/
+@103  = ~Un anillo es una peque√±a banda de metal precioso que se utiliza como joya. Algunos anillos poco comunes han tenido encantamientos que confieren varias propiedades m√°gicas. Estos anillos son muy buscados, especialmente por aqu√©llos que se dedican a las aventuras.~*/
 @102  = ~Anillo de resistencia a la electricidad~
-@104  = ~El origen de este anillo es desconocido. Quiz·s fuera fabricado por un mago que pretendiÛ viajar al plano elemental de aire.
+@104  = ~El origen de este anillo es desconocido. Quiz√°s fuera fabricado por un mago que pretendi√≥ viajar al plano elemental de aire.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
 - Resistencia a la electricidad: +40%
@@ -26,13 +26,13 @@ Peso: 0
 No permitido a:
  Asesino de magos~
 
-@105  = ~Anillo de f·cil apertura~
-@106  = ~Este anillo fue creado por el jefe de una cofradÌa de ladrones, ya que sus miembros eran muy patosos. Gracias a los poderes m·gicos de este anillo cualquier cerradura es f·cil de abrir.
+@105  = ~Anillo de f√°cil apertura~
+@106  = ~Este anillo fue creado por el jefe de una cofrad√≠a de ladrones, ya que sus miembros eran muy patosos. Gracias a los poderes m√°gicos de este anillo cualquier cerradura es f√°cil de abrir.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes especiales:
-- lanzar Apertura tres veces al dÌa.
+- lanzar Apertura tres veces al d√≠a.
 
 Peso: 0
 
@@ -41,20 +41,20 @@ No permitido a:
 
 /* DEPRECATED as of v2.0.0
 @107  = ~Armadura de cuero~
-@109  = ~La armadura de cuero, a pesar de la falsa creencia extendida, no es suave y fina como el cuero que se utiliza para las botas de los exploradores o para las t˙nicas de los druidas. Este tipo de cuero ofrece una protecciÛn mejor que la vestimenta habitual.
+@109  = ~La armadura de cuero, a pesar de la falsa creencia extendida, no es suave y fina como el cuero que se utiliza para las botas de los exploradores o para las t√∫nicas de los druidas. Este tipo de cuero ofrece una protecci√≥n mejor que la vestimenta habitual.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Clase de armadura: 8
 Peso: 15
 No permitido a:
  Mago~*/
-@108  = ~Armadura de aurovÛrax +2~
-@110  = ~Se supone que esta armadura de tono dorado est· fabricada con la piel de un feroz aurovÛrax, una bestia similar a un glotÛn con seis patas que no sÛlo come carne, sino tambiÈn metales preciosos. La dieta de la criatura da a su piel un acabado espectacular e increÌbles cualidades protectoras, una capacidad de resistencia compartida por la armadura fabricada a partir de ella.
+@108  = ~Armadura de aurov√≥rax +2~
+@110  = ~Se supone que esta armadura de tono dorado est√° fabricada con la piel de un feroz aurov√≥rax, una bestia similar a un glot√≥n con seis patas que no s√≥lo come carne, sino tambi√©n metales preciosos. La dieta de la criatura da a su piel un acabado espectacular e incre√≠bles cualidades protectoras, una capacidad de resistencia compartida por la armadura fabricada a partir de ella.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
-Clase de armadura: 6 (3 contra daÒo cortante y perforante, 8 contra daÒo de proyectil)
+Clase de armadura: 6 (3 contra da√±o cortante y perforante, 8 contra da√±o de proyectil)
 Requisitos: Fuerza 4
 
 Peso: 5
@@ -63,47 +63,47 @@ No permitido a:
  Mago
  Monje
  Cambiaformas
- Kens·i~
+ Kens√°i~
 
 @111  = ~Armadura del maestro de los ladrones~
-@112  = ~El origen de esta armadura se ha perdido en el tiempo. Durante aÒos los jefes de las cofradÌas de ladrones m·s importantes han luchado por ella, ya que se dice que quien la posea se convertir· en el mejor ladrÛn de todos los tiempos y podr· ser llamado el maestro de los ladrones.
+@112  = ~El origen de esta armadura se ha perdido en el tiempo. Durante a√±os los jefes de las cofrad√≠as de ladrones m√°s importantes han luchado por ella, ya que se dice que quien la posea se convertir√° en el mejor ladr√≥n de todos los tiempos y podr√° ser llamado el maestro de los ladrones.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
 - Bonificador +2 a la Destreza
 - +75% a esconderse en las sombras
 
-Clase de armadura: 4 (2 contra daÒo cortante, 3 contra daÒo perforante y de proyectil)
+Clase de armadura: 4 (2 contra da√±o cortante, 3 contra da√±o perforante y de proyectil)
 Requisitos: Fuerza 6
 
 Peso: 8
 
-SÛlo permitido a:
- LadrÛn (simple, dual, & multi-clase)~
+S√≥lo permitido a:
+ Ladr√≥n (simple, dual, & multi-clase)~
 
 /* DEPRECATED as of v2.0.0
 @113  = ~Arco corto~
-@115  = ~Los arcos cortos fueron los primeros en desarrollarse, aunque no recibÌan este nombre. …ste es un tÈrmino que se aplica a todo lo que no sea un arco largo. Las varas de los arcos cortos son de unos 150 centÌmetros de media. Con el paso del tiempo, se hicieron intentos de mejorar el alcance de los arcos. Esto se hacÌa alargando las varas o aumentando la flexibilidad sin cambiar la longitud. El primer caso dio como resultado el arco largo.
+@115  = ~Los arcos cortos fueron los primeros en desarrollarse, aunque no recib√≠an este nombre. √âste es un t√©rmino que se aplica a todo lo que no sea un arco largo. Las varas de los arcos cortos son de unos 150 cent√≠metros de media. Con el paso del tiempo, se hicieron intentos de mejorar el alcance de los arcos. Esto se hac√≠a alargando las varas o aumentando la flexibilidad sin cambiar la longitud. El primer caso dio como resultado el arco largo.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Peso: 2
 Factor de velocidad: 6
 Talento marcial: Arco
 No permitido a:
- ClÈrigo
+ Cl√©rigo
  Druida
  Mago~*/
 @114  = ~Arco corto +2 de Defensa~
-@116  = ~Este arco fue creado para compensar la falta de escudo cuando se usa. Dotando asÌ a su propietario de una pequeÒa tirada de salvaciÛn.
+@116  = ~Este arco fue creado para compensar la falta de escudo cuando se usa. Dotando as√≠ a su propietario de una peque√±a tirada de salvaci√≥n.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
-- Clase de armadura: bonificaciÛn +1
+- Clase de armadura: bonificaci√≥n +1
 
-GAC0: bonificaciÛn +2
+GAC0: bonificaci√≥n +2
 Factor de velocidad: 4
 Talento marcial: Arco corto
 Tipo de arma: a dos manos
@@ -112,67 +112,67 @@ Requisitos: Fuerza 3
 Peso: 2
 
 No permitido a:
- ClÈrigo
+ Cl√©rigo
  Druida
  Mago
  Monje
- Kens·i
+ Kens√°i
  Caballero~
 
 /* DEPRECATED as of v2.0.0
 @117  = ~Brazales~
-@119  = ~Los brazales son gruesas bandas de metal o de cuero que van atadas con correas al antebrazo del personaje. Por lo general, la magia infundida en los brazales sÛlo sirve durante el combate, ya que la mayorÌa de ellos sirven para proteger a su portador de las lesiones y aumentar las posibilidades de golpear al contrincante. Sin embargo hay excepciones y cada dÌa se producen m·s.~*/
+@119  = ~Los brazales son gruesas bandas de metal o de cuero que van atadas con correas al antebrazo del personaje. Por lo general, la magia infundida en los brazales s√≥lo sirve durante el combate, ya que la mayor√≠a de ellos sirven para proteger a su portador de las lesiones y aumentar las posibilidades de golpear al contrincante. Sin embargo hay excepciones y cada d√≠a se producen m√°s.~*/
 @118  = ~Guantes de robar mayores~
-@120  = ~Estos guantes pertenecieron al gran ladrÛn Urank de Puerta de Baldur. Tras amasar una gran fortuna se convirtiÛ en comerciante y jurÛ que no robarÌa m·s, vendiendo sus guantes especiales de robar para no tener tentaciones. Poco despuÈs sus negocios fueron mal y se arruinÛ por completo.
+@120  = ~Estos guantes pertenecieron al gran ladr√≥n Urank de Puerta de Baldur. Tras amasar una gran fortuna se convirti√≥ en comerciante y jur√≥ que no robar√≠a m√°s, vendiendo sus guantes especiales de robar para no tener tentaciones. Poco despu√©s sus negocios fueron mal y se arruin√≥ por completo.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
 - +20% a hurtar
 
 Peso: 2
 
-SÛlo permitido a:
+S√≥lo permitido a:
  Bardo
- LadrÛn~
+ Ladr√≥n~
 
 /* DEPRECATED as of v2.0.0
 @121  = ~Manto~
-@123  = ~El manto puede tener cualquier forma y hacerse con cualquier tipo de tela. La forma m·s habitual es una pieza redonda de tela con un agujero en el centro para la cabeza, con la tela drapeada desde el cuello con una cadena, un broche, un cordÛn o alfileres.~*/
+@123  = ~El manto puede tener cualquier forma y hacerse con cualquier tipo de tela. La forma m√°s habitual es una pieza redonda de tela con un agujero en el centro para la cabeza, con la tela drapeada desde el cuello con una cadena, un broche, un cord√≥n o alfileres.~*/
 @122  = ~Manto de las Sombras~
-@124  = ~El Manto de la Sombras fue creado para que lo usaran los Maestros de las Sombras de Amn. Los Maestros de Sombras son la orden m·s alta dentro de la jerarquÌa de los Ladrones de las Sombras.
+@124  = ~El Manto de la Sombras fue creado para que lo usaran los Maestros de las Sombras de Amn. Los Maestros de Sombras son la orden m√°s alta dentro de la jerarqu√≠a de los Ladrones de las Sombras.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
 - +40% a esconderse en las sombras
 
 Peso: 2
 
-SÛlo permitido a:
- LadrÛn (de clase ˙nica, dual o m˙ltiple)~
+S√≥lo permitido a:
+ Ladr√≥n (de clase √∫nica, dual o m√∫ltiple)~
 
 /* DEPRECATED as of v2.0.0
 @125  = ~Daga~
-@127  = ~La daga tÌpica tiene una hoja puntiaguda de doble filo, al contrario que el cuchillo, que sÛlo tiene un filo y es un poco m·s corto que la daga.
+@127  = ~La daga t√≠pica tiene una hoja puntiaguda de doble filo, al contrario que el cuchillo, que s√≥lo tiene un filo y es un poco m√°s corto que la daga.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
-DaÒo: 1D4
-Tipo de daÒo: Perforante
+Da√±o: 1D4
+Tipo de da√±o: Perforante
 Peso: 1
 Factor de velocidad: 2
 Talento marcial: Daga
 No permitido a:
- ClÈrigo~*/
-@126  = ~AguijÛn venenoso +1~
-@128  = ~Esta daga fue creada a partir del aguijÛn de una criatura. Permitiendo introducir su veneno a su vÌctima cuando es golpeada con ella.
+ Cl√©rigo~*/
+@126  = ~Aguij√≥n venenoso +1~
+@128  = ~Esta daga fue creada a partir del aguij√≥n de una criatura. Permitiendo introducir su veneno a su v√≠ctima cuando es golpeada con ella.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
-DaÒo: 1D4+1, +2 daÒo de Veneno (por 10 segundos)
+Da√±o: 1D4+1, +2 da√±o de Veneno (por 10 segundos)
 GAC0: +1
-Tipo de daÒo: Perforante
+Tipo de da√±o: Perforante
 Factor de velocidad: 1
 Talento marcial: Daga
 Tipo de arma: A una mano
@@ -181,20 +181,20 @@ Requisitos: Fuerza 3
 Peso: 1
 
 No permitido a:
- ClÈrigo
- SeÒor de las bestias~
+ Cl√©rigo
+ Se√±or de las bestias~
 
 @129  = ~Daga de muerte +2~
-@130  = ~Esta daga fue creada por un malvado nigromante con terribles hechizos de muerte, para usarla como arma personal. Encontrando Èl mismo la muerte a manos de la daga, al pincharse en un dedo cuando usaba esta para abrir un sobre.
+@130  = ~Esta daga fue creada por un malvado nigromante con terribles hechizos de muerte, para usarla como arma personal. Encontrando √©l mismo la muerte a manos de la daga, al pincharse en un dedo cuando usaba esta para abrir un sobre.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes de combate:
-- 20% con cada golpe de que la vÌctima deba salvarse contra muerte m·gica (con -3) o morir de inmediato.
+- 20% con cada golpe de que la v√≠ctima deba salvarse contra muerte m√°gica (con -3) o morir de inmediato.
 
 GAC0: +2
-DaÒo: 1D4 + 2
-Tipo de daÒo: Perforante
+Da√±o: 1D4 + 2
+Tipo de da√±o: Perforante
 Factor de velocidad: 0
 Talento marcial: Daga
 Tipo: a una mano
@@ -203,35 +203,35 @@ Requisitos: Fuerza 3
 Peso: 1
 
 No permitido a:
- ClÈrigo
- SeÒor de las bestias~
+ Cl√©rigo
+ Se√±or de las bestias~
 
 @131  = ~Capucha~
 @132  = ~Capucha de Serick~
-@133  = ~Una simple capucha de ladrÛn, ˙til para cubrirse el rostro y pasar desapercibido.~
-@134  = ~Serick era un afamado ladrÛn que tenÌa muchos enemigos. Era un luchador invencible, sin rival en el combate, asÌ que sus enemigos siempre intentaban apuÒalarle por la espalda. Pero por alguna extraÒa razÛn siempre fallaban.
+@133  = ~Una simple capucha de ladr√≥n, √∫til para cubrirse el rostro y pasar desapercibido.~
+@134  = ~Serick era un afamado ladr√≥n que ten√≠a muchos enemigos. Era un luchador invencible, sin rival en el combate, as√≠ que sus enemigos siempre intentaban apu√±alarle por la espalda. Pero por alguna extra√±a raz√≥n siempre fallaban.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
-- El portador es inmune a apuÒalamiento.
+- El portador es inmune a apu√±alamiento.
 
 Peso: 1
 
-SÛlo permitido a:
- LadrÛn (de clase ˙nica, dual o m˙ltiple)~
+S√≥lo permitido a:
+ Ladr√≥n (de clase √∫nica, dual o m√∫ltiple)~
 
 /* DEPRECATED as of v2.0.0
 @135  = ~Botas~
-@137  = ~Las botas las suelen hacer a mano los zapateros. Las botas normales se hacen partiendo de un molde, pero las buenas se diseÒan para el pie de alguna persona en particular.
+@137  = ~Las botas las suelen hacer a mano los zapateros. Las botas normales se hacen partiendo de un molde, pero las buenas se dise√±an para el pie de alguna persona en particular.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Peso: 4~*/
 @136  = ~Botas de sigilo mayores~
-@138  = ~El sigilo es la mejor arma de muchos ladrones por eso muchos han creado objetos m·gicos especiales para mejorarlo. Estas botas no fueron creadas originariamente para un ladrÛn, fueron creadas para un noble que se dedicaba a espiar cÛmo su mujer le era infiel . Asesinado por el amante de su esposa las botas se perdieron en el tiempo hasta ahora. Hay quien dice que el amante fue el propio Darron.
+@138  = ~El sigilo es la mejor arma de muchos ladrones por eso muchos han creado objetos m√°gicos especiales para mejorarlo. Estas botas no fueron creadas originariamente para un ladr√≥n, fueron creadas para un noble que se dedicaba a espiar c√≥mo su mujer le era infiel . Asesinado por el amante de su esposa las botas se perdieron en el tiempo hasta ahora. Hay quien dice que el amante fue el propio Darron.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
 - +30% a moverse sigilosamente
@@ -240,45 +240,45 @@ Aptitudes poseidas:
 Peso: 4
 
 Permitido a:
- LadrÛn
+ Ladr√≥n
  Monje
  Explorador~
 
 @139  = ~Botas de serpiente~
-@140  = ~Las botas de serpiente est·n fabricadas con piel de serpiente sagrada. TraÌda de tierras lejanas son muy apreciadas por muchos nobles ya que con ellas puestas evitan ser envenados, gracias a las propiedades m·gicas que poseen las botas.
+@140  = ~Las botas de serpiente est√°n fabricadas con piel de serpiente sagrada. Tra√≠da de tierras lejanas son muy apreciadas por muchos nobles ya que con ellas puestas evitan ser envenados, gracias a las propiedades m√°gicas que poseen las botas.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes poseidas:
-- Aptitudes poseÌdas: Inmunidad a venenos
+- Aptitudes pose√≠das: Inmunidad a venenos
 - Bonificador a la Clase de Armadura: +1 contra armas perforadoras
 
 Peso: 4~
 
 /* DEPRECATED as of v2.0.0
 @141  = ~Katana~
-@143  = ~La katana es una espada curvada con un ˙nico filo y acabada en punta. Quiz· sea una de las mejores espadas que se han fabricado nunca. Los pasos de su creaciÛn, un proceso largo y secreto, son m·s una forma de arte que cualquier otra cosa. Su hoja es una de las facetas m·s importantes de la cultura de Kara-Tur. Tocar o coger la katana de un samur·i es un insulto que atraer· su ira. Que un gaijin o extranjero posea una de estas espadas es algo raro. O el gaijin ha sido honrado por un importante ministro o ha asesinado a un samur·i.
+@143  = ~La katana es una espada curvada con un √∫nico filo y acabada en punta. Quiz√° sea una de las mejores espadas que se han fabricado nunca. Los pasos de su creaci√≥n, un proceso largo y secreto, son m√°s una forma de arte que cualquier otra cosa. Su hoja es una de las facetas m√°s importantes de la cultura de Kara-Tur. Tocar o coger la katana de un samur√°i es un insulto que atraer√° su ira. Que un gaijin o extranjero posea una de estas espadas es algo raro. O el gaijin ha sido honrado por un importante ministro o ha asesinado a un samur√°i.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
-DaÒo: 1D10
-Tipo de daÒo: Cortante
+Da√±o: 1D10
+Tipo de da√±o: Cortante
 Peso: 6
 Factor de velocidad: 4
 Talento marcial: Katana
 Tipo: a una mano
 No permitido a:
- ClÈrigo
+ Cl√©rigo
  Druida
  Mago~*/
 @142  = ~La Senda del Maestro Li~
-@144  = ~Una vez se creyÛ que sÛlo habÌa un ejemplar de la destreza de este artesano, pero ahora se sabe que varias katanas de este tipo est·n relacionadas con una nave que encallÛ en la Costa de la Espada ya hace algunos aÒos. Todas llevan el sello del Maestro Hu Li, el gran artÌfice oriental, aunque poco m·s se sabe de Èl.
+@144  = ~Una vez se crey√≥ que s√≥lo hab√≠a un ejemplar de la destreza de este artesano, pero ahora se sabe que varias katanas de este tipo est√°n relacionadas con una nave que encall√≥ en la Costa de la Espada ya hace algunos a√±os. Todas llevan el sello del Maestro Hu Li, el gran art√≠fice oriental, aunque poco m√°s se sabe de √©l.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 GAC0: Bonificador +2
-DaÒo: 1d10 + 2, +2 de daÒo por ·cido
-Tipo de daÒo: Cortante
+Da√±o: 1d10 + 2, +2 de da√±o por √°cido
+Tipo de da√±o: Cortante
 Factor de velocidad: 1
 Talento marcial: Katana
 Tipo: a una mano
@@ -287,22 +287,22 @@ Requisitos: Fuerza 6
 Peso: 4
 
 No permitido a:
- ClÈrigo
+ Cl√©rigo
  Druida
  Mago
- SeÒor de las bestias~
+ Se√±or de las bestias~
 
-@145  = ~Furia del DragÛn Katana +3~
-@146  = ~Aunque en apariencia parece una espada normal, esta katana dio muerte a un terrible dragÛn. El alma del dragÛn quedo encerrada dentro de la espada, d·ndole a Èsta terribles poderes sobre el dominio del fuego.
+@145  = ~Furia del Drag√≥n Katana +3~
+@146  = ~Aunque en apariencia parece una espada normal, esta katana dio muerte a un terrible drag√≥n. El alma del drag√≥n quedo encerrada dentro de la espada, d√°ndole a √©sta terribles poderes sobre el dominio del fuego.
 
-CARACTERÕSTICAS:
+CARACTER√çSTICAS:
 
 Aptitudes especiales:
-- Lanza una bola de fuego el dÌa.
+- Lanza una bola de fuego el d√≠a.
 
 GAC0: +3
-DaÒo: 1d12 + 3, +6 de daÒo por fuego
-Tipo de daÒo: Cortante
+Da√±o: 1d12 + 3, +6 de da√±o por fuego
+Tipo de da√±o: Cortante
 Factor de velocidad: 1
 Talento marcial: Katana
 Tipo: a una mano
@@ -311,39 +311,39 @@ Requisitos: Fuerza 6
 Peso: 4
 
 No permitido a:
- ClÈrigo
+ Cl√©rigo
  Druida
  Mago
- SeÒor de las bestias~
+ Se√±or de las bestias~
 
 @147  = ~Cofre dimensional custodiado~
 @148  = ~Cofre dimensional custodiado
-(ConjuraciÛn/ConvocaciÛn, InvocaciÛn/EvocaciÛn)
+(Conjuraci√≥n/Convocaci√≥n, Invocaci√≥n/Evocaci√≥n)
 Nivel: 7
 Alcance: Ilimitado
-DuraciÛn: Especial
+Duraci√≥n: Especial
 Tiempo de lanzamiento: 9
-¡rea de efecto: Especial
-Tirada de salvaciÛn: Especial
+√Årea de efecto: Especial
+Tirada de salvaci√≥n: Especial
 
-Este conjuro es una versiÛn avanzada del conjuro "Cofre dimensional". B·sicamente, el conjuro funciona de forma similar, pero incorpora un guardi·n planar para que custodie el cofre en su localizaciÛn entre los planos, evitando que sea inspeccionado y saqueado por criaturas nativas de dicho lugar.
+Este conjuro es una versi√≥n avanzada del conjuro "Cofre dimensional". B√°sicamente, el conjuro funciona de forma similar, pero incorpora un guardi√°n planar para que custodie el cofre en su localizaci√≥n entre los planos, evitando que sea inspeccionado y saqueado por criaturas nativas de dicho lugar.
 
-Cuando se lanza el conjuro, Èste invocar· al Guardi·n del Cofre, que expondr· el contenido del Cofre al mago. El interior de este cofre pr·cticamente carece de fondo, y puede almacenar objetos cualesquiera.
+Cuando se lanza el conjuro, √©ste invocar√° al Guardi√°n del Cofre, que expondr√° el contenido del Cofre al mago. El interior de este cofre pr√°cticamente carece de fondo, y puede almacenar objetos cualesquiera.
 
-El Guardi·n est· ligado a la voluntad del mago, pero no batallar· mientras permanezca en el plano Primario o cualesquiera al que sea llamado: sÛlo combatir· a las criaturas planares que intenten abrir el cofre. Sin embargo, si es atacado en el breve plazo que permanezca junto al mago, se defender·, atacando a su agresor y rompiendo cualquier tipo de obligaciÛn m·gica. Si es destruido, se recompondr· junto al cofre en otro plano, pues su esencia est· ligada al mismo y sÛlo ser· realmente destruido cuando se destruya el cofre: otra razÛn m·s que le obliga a custodiar el Cofre.~
+El Guardi√°n est√° ligado a la voluntad del mago, pero no batallar√° mientras permanezca en el plano Primario o cualesquiera al que sea llamado: s√≥lo combatir√° a las criaturas planares que intenten abrir el cofre. Sin embargo, si es atacado en el breve plazo que permanezca junto al mago, se defender√°, atacando a su agresor y rompiendo cualquier tipo de obligaci√≥n m√°gica. Si es destruido, se recompondr√° junto al cofre en otro plano, pues su esencia est√° ligada al mismo y s√≥lo ser√° realmente destruido cuando se destruya el cofre: otra raz√≥n m√°s que le obliga a custodiar el Cofre.~
 
 @149  = ~Estatua~
-@150  = ~Estatua del Guardi·n~
-@151  = ~Esta estatua representa alg˙n tipo de ser de un tamaÒo superior al de un humano. Su pose hace pensar que se est· abriendo paso a travÈs de un fluido mientras sostiene algo pesado entre los brazos.
+@150  = ~Estatua del Guardi√°n~
+@151  = ~Esta estatua representa alg√∫n tipo de ser de un tama√±o superior al de un humano. Su pose hace pensar que se est√° abriendo paso a trav√©s de un fluido mientras sostiene algo pesado entre los brazos.
 
-Su utilidad es desconocida, pero late con alg˙n tipo de poder m·gico.
-
-Peso: 15~
-@152  = ~Esta estatua ha sido hechizada con un conjuro mejorado de Cofre dimensional. Al usarla, la estatua llamar· a una criatura llamada el Guardi·n, cuyo cometido es proteger un cofre m·gico.
-
-Este cofre est· fabricado con los materiales m·s valiosos, pero su poder consiste en que es capaz de almacenar una gran cantidad de objetos. El cofre reside en una localizaciÛn interplanar, protegido de cualquier hurto.
-
-El mago puede llamar a su lado al Guardi·n hasta dos veces al dÌa para poder introducir y sacar objetos de su interior, a voluntad.
+Su utilidad es desconocida, pero late con alg√∫n tipo de poder m√°gico.
 
 Peso: 15~
-@153  = ~Guardi·n~
+@152  = ~Esta estatua ha sido hechizada con un conjuro mejorado de Cofre dimensional. Al usarla, la estatua llamar√° a una criatura llamada el Guardi√°n, cuyo cometido es proteger un cofre m√°gico.
+
+Este cofre est√° fabricado con los materiales m√°s valiosos, pero su poder consiste en que es capaz de almacenar una gran cantidad de objetos. El cofre reside en una localizaci√≥n interplanar, protegido de cualquier hurto.
+
+El mago puede llamar a su lado al Guardi√°n hasta dos veces al d√≠a para poder introducir y sacar objetos de su interior, a voluntad.
+
+Peso: 15~
+@153  = ~Guardi√°n~
